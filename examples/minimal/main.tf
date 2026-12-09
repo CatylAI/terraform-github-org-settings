@@ -1,6 +1,6 @@
 # The smallest correct call: every secure default applies. A consumer sources the module by tag:
 #   source  = "CatylAI/org-settings/github"
-#   version = "0.1.0"
+#   version = "0.2.0"
 #
 # The settings apply to the github provider's owner, which must be an organisation.
 module "org_settings" {
